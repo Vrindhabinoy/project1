@@ -1,0 +1,67 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: #007BFF;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 5px;
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+header .contact a, header .contact span {
+    color: white;
+    margin: 0 8px;
+    text-decoration: none;
+}
+
+section {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+h2 {
+    margin-bottom: 10px;
+    color: #007BFF;
+}
+
+ul {
+    list-style: square inside;
+    margin-left: 10px;
+}
+
+.project {
+    background: #fff;
+    padding: 15px;
+    margin-top: 10px;
+    border-left: 4px solid #007BFF;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+footer {
+    text-align: center;
+    background: #007BFF;
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+}
